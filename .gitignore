@@ -6,6 +6,10 @@ __pycache__/
 *.pyc
 *.pyo
 
+# Large media files (>100MB)
+assets/music/track_02.mp3
+assets/music/track_02.webm
+
 # Output
 pipeline_output/
 
