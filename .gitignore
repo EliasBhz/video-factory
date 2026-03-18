@@ -1,0 +1,14 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Output
+pipeline_output/
+
+# OS
+.DS_Store
+Thumbs.db

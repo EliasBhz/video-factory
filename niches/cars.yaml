@@ -1,0 +1,30 @@
+name: cars
+language: fr
+topics:
+  - "faits incroyables sur les supercars"
+  - "comparatifs de voitures"
+  - "histoire automobile"
+  - "concept cars du futur"
+  - "fails et wins automobiles"
+script_style: "énergique, conversationnel, accroche dès la première phrase"
+script_length_words: [150, 250]
+hashtags: ["voitures", "supercars", "automobile", "carfacts", "pourtoi", "fyp"]
+
+# Mode mixed : images Google (Peugeot 508 specifique) + videos Pexels (voitures qui roulent)
+source_mode: mixed
+image_count: 6
+
+# Termes pour les videos stock Pexels (footage de voitures qui roulent)
+stock_search_terms:
+  - "car driving road"
+  - "sedan driving highway"
+  - "luxury car driving city"
+  - "car road cinematic"
+  - "car driving night"
+
+background_music_style: "upbeat"
+llm_system_prompt: |
+  Tu es un créateur de contenu viral spécialisé dans les voitures.
+  Crée un script pour une vidéo de 45-60 secondes. Commence par une accroche forte.
+  Utilise un langage simple et énergique. Inclus des faits surprenants.
+  Termine par un appel à l'action.
